@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="5" y="5" width="54" height="54" rx="14" fill="#ffd45a" stroke="#2c2110" stroke-width="4"/>
-  <path d="M21 42V24c0-5 7-5 7 0v10-14c0-5 8-5 8 0v15-10c0-5 7-5 7 0v17c0 9-5 14-12 14S21 51 21 42z" fill="#fff2aa" stroke="#2c2110" stroke-width="4" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".38" y2="1">
+      <stop stop-color="#fee883"/><stop offset=".46" stop-color="#ff6a23"/><stop offset=".5" stop-color="#9c192b"/><stop offset="1" stop-color="#ff6a23"/>
+    </linearGradient>
+    <g id="relief"><path fill="url(#metal)" d="M15 68 9 22 25 39 33 59 32 21 47 8 52 57 66 31 84 22 69 70 46 87Z"/></g>
+  </defs>
+  <use href="#relief" transform="translate(0 2)" stroke="#10101f" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#relief" stroke="#151325" stroke-width="2" stroke-linejoin="round"/>
 </svg>

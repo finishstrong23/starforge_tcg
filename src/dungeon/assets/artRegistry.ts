@@ -1,13 +1,12 @@
 import type { BlessingId } from '../data/blessings';
 import type { Faction, IntentType, NodeType, PotionCategory, Rift, StatusEffectType } from '../types';
-
-const assetUrl = (path: string): string => `${import.meta.env.BASE_URL}${path}`;
+import { assetUrl } from './assetUrl';
 
 export const factionArt: Record<Faction, string> = {
-  Pyroclast: assetUrl('art/dungeon/factions/pyroclast.svg'),
-  Cogsmiths: assetUrl('art/dungeon/factions/cogsmiths.png'),
-  Luminar: assetUrl('art/dungeon/factions/luminar.png'),
-  WarpRiders: assetUrl('art/dungeon/factions/warpriders.png'),
+  Pyroclast: assetUrl('art/dungeon/factions/pyroclast.webp'),
+  Cogsmiths: assetUrl('art/dungeon/factions/cogsmiths.webp'),
+  Luminar: assetUrl('art/dungeon/factions/luminar.webp'),
+  WarpRiders: assetUrl('art/dungeon/factions/warpriders.webp'),
 };
 
 export const factionResourceArt: Record<Faction, string> = {
@@ -18,19 +17,27 @@ export const factionResourceArt: Record<Faction, string> = {
 };
 
 export const sceneArt = {
-  classSelect: assetUrl('art/dungeon/backgrounds/pyroclast_courtyard.png'),
-  combat: assetUrl('art/dungeon/backgrounds/combat_canyon_river_simple.png'),
-  map: assetUrl('art/dungeon/backgrounds/map_overworld.png'),
-  shop: assetUrl('art/dungeon/backgrounds/shop_bazaar_no_crystals.png'),
-  rest: assetUrl('art/dungeon/backgrounds/rest_greenhouse_no_crystals.png'),
-  boss: assetUrl('art/dungeon/backgrounds/boss.svg'),
-  draft: assetUrl('art/dungeon/backgrounds/draft.svg'),
-  reward: assetUrl('art/dungeon/backgrounds/reward_treasury_simple.png'),
-  blessing: assetUrl('art/dungeon/backgrounds/blessing.svg'),
-  event: assetUrl('art/dungeon/backgrounds/event.svg'),
-  victory: assetUrl('art/dungeon/backgrounds/victory.svg'),
-  defeat: assetUrl('art/dungeon/backgrounds/defeat.svg'),
+  classSelect: assetUrl('art/dungeon/backgrounds/setup.webp'),
+  combat: assetUrl('art/dungeon/backgrounds/combat.webp'),
+  innerForge: assetUrl('art/dungeon/backgrounds/inner_forge.webp'),
+  deepBelow: assetUrl('art/dungeon/backgrounds/deep_below.webp'),
+  boss: assetUrl('art/dungeon/backgrounds/boss.webp'),
+  map: assetUrl('art/dungeon/backgrounds/map.webp'),
+  shop: assetUrl('art/dungeon/backgrounds/shop.webp'),
+  rest: assetUrl('art/dungeon/backgrounds/rest.webp'),
+  draft: assetUrl('art/dungeon/backgrounds/draft.webp'),
+  reward: assetUrl('art/dungeon/backgrounds/reward.webp'),
+  blessing: assetUrl('art/dungeon/backgrounds/blessing.webp'),
+  event: assetUrl('art/dungeon/backgrounds/event.webp'),
+  victory: assetUrl('art/dungeon/backgrounds/victory.webp'),
+  defeat: assetUrl('art/dungeon/backgrounds/defeat.webp'),
 } as const;
+
+const combatArt = { 1: sceneArt.combat, 2: sceneArt.innerForge, 3: sceneArt.deepBelow };
+
+export function getCombatArt(act: 1 | 2 | 3, boss = false): string {
+  return boss ? sceneArt.boss : combatArt[act];
+}
 
 export type SceneArtId = keyof typeof sceneArt;
 
@@ -122,15 +129,15 @@ export function getMapNodeArt(type: NodeType): string {
 }
 
 export function getEnemyArt(enemyId: string, isBoss = false): string {
-  return assetUrl(`art/dungeon/${isBoss ? 'bosses' : 'enemies'}/${enemyId}.svg`);
+  return assetUrl(`art/dungeon/${isBoss ? 'bosses' : 'enemies'}/${enemyId}.webp`);
 }
 
 export function getRelicArt(relicId: string): string {
-  return assetUrl(`art/dungeon/relics/${relicId}.svg`);
+  return assetUrl(`art/dungeon/relics/${relicId}.webp`);
 }
 
 export function getPotionArt(potionId: string): string {
-  return assetUrl(`art/dungeon/potions/${potionId}.svg`);
+  return assetUrl(`art/dungeon/potions/${potionId}.webp`);
 }
 
 export function getBlessingArt(blessingId: BlessingId): string {
@@ -142,7 +149,7 @@ export function getPotionEffectArt(category: PotionCategory | 'Phoenix'): string
 }
 
 export function getCardArt(cardId: string): string {
-  return assetUrl(`cards/${cardId}.svg`);
+  return assetUrl(`cards/${cardId}.webp`);
 }
 
 export function getIntentArt(intent: IntentType): string {

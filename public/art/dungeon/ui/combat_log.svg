@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="8" y="10" width="48" height="44" rx="8" fill="#f6d36d" stroke="#172333" stroke-width="4"/>
-  <rect x="16" y="18" width="32" height="6" rx="3" fill="#ffffff" stroke="#172333" stroke-width="3"/>
-  <rect x="16" y="30" width="24" height="6" rx="3" fill="#8ed6ff" stroke="#172333" stroke-width="3"/>
-  <rect x="16" y="42" width="28" height="6" rx="3" fill="#ffffff" stroke="#172333" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".38" y2="1">
+      <stop stop-color="#fff8b3"/><stop offset=".46" stop-color="#fcb848"/><stop offset=".5" stop-color="#b75524"/><stop offset="1" stop-color="#fcb848"/>
+    </linearGradient>
+    <g id="relief"><path fill="url(#metal)" d="M7 14 40 20 48 27 56 20 89 14 87 74 57 78 48 85 39 78 9 74Z"/><path fill="#16142a" d="M45 29H51V76H45ZM16 29 38 34V39L16 35ZM58 34 80 29V35L58 39Z"/></g>
+  </defs>
+  <use href="#relief" transform="translate(0 2)" stroke="#10101f" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#relief" stroke="#151325" stroke-width="2" stroke-linejoin="round"/>
 </svg>

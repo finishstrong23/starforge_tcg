@@ -1,3 +1,5 @@
+> Historical notes for the [previous art pass](https://github.com/finishstrong23/starforge_tcg/tree/2e1a206/public). For current assets, use the [manifest](ART_ASSET_MANIFEST.md) and [style guide](docs/ART_REVIEW.md).
+
 # STARFORGE Art Pipeline
 
 ## Asset Roots

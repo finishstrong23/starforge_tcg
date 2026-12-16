@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" rx="48" fill="#77dcf1"/><path d="M66 104h124v76H66z" fill="#7a4a2a" stroke="#20212a" stroke-width="14" stroke-linejoin="round"/><path d="M80 76h96c8 0 14 6 14 14v24H66V90c0-8 6-14 14-14z" fill="#ffcc4d" stroke="#20212a" stroke-width="14" stroke-linejoin="round"/><path d="M128 94l28 36-28 36-28-36z" fill="#e8fbff" stroke="#20212a" stroke-width="10" stroke-linejoin="round"/><path d="M66 124h124" stroke="#20212a" stroke-width="12"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".38" y2="1">
+      <stop stop-color="#ecffff"/><stop offset=".46" stop-color="#63dbf8"/><stop offset=".5" stop-color="#306cc4"/><stop offset="1" stop-color="#63dbf8"/>
+    </linearGradient>
+    <g id="relief"><g transform="translate(6.719999999999999 18.72) scale(0.86)"><path fill="url(#metal)" d="M10 42V32Q12 16 28 16H68Q84 16 86 32V42ZM10 50H86V78H10Z"/><path fill="#16142a" d="M20 22H29V74H20ZM67 22H76V74H67Z"/><path fill="#fff4bd" d="M40 39H56V56H40Z"/></g><g transform="translate(24.96 1.9600000000000009) scale(0.48)"><path fill="url(#metal)" d="M48 7 77 40 48 88 19 40Z"/><path fill="#16142a" d="M48 17 48 73 29 40Z"/><path fill="#fff4bd" d="M48 17 65 39 48 34Z"/></g></g>
+  </defs>
+  <use href="#relief" transform="translate(0 2)" stroke="#10101f" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#relief" stroke="#151325" stroke-width="2" stroke-linejoin="round"/>
+</svg>

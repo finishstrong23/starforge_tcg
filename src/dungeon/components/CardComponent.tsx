@@ -259,7 +259,6 @@ export const CardComponent: React.FC<CardComponentProps> = ({
   const isDraftSize = !compact && size === 'draft';
   const w = compact ? 'var(--dungeon-card-compact-w)' : isDraftSize ? 'var(--dungeon-card-draft-w)' : 'var(--dungeon-card-w)';
   const h = compact ? 'var(--dungeon-card-compact-h)' : isDraftSize ? 'var(--dungeon-card-draft-h)' : 'var(--dungeon-card-h)';
-  const artSize = compact ? 'var(--dungeon-card-compact-art)' : isDraftSize ? 'var(--dungeon-card-draft-art)' : 'var(--dungeon-card-art)';
   const fallbackArtSize = compact ? 26 : isDraftSize ? 84 : 58;
 
   const styles: Record<string, React.CSSProperties> = {
@@ -592,9 +591,10 @@ export const CardComponent: React.FC<CardComponentProps> = ({
             fallback={<CardFallbackToken card={card} size={fallbackArtSize} compact={compact} />}
             alt=""
             style={{
-              width: artSize,
-              height: compact ? 'calc(var(--dungeon-card-compact-art) * 0.92)' : artSize,
+              width: compact ? 'var(--dungeon-card-compact-art)' : '100%',
+              height: compact ? 'calc(var(--dungeon-card-compact-art) * 0.92)' : '100%',
             }}
+            imgStyle={{ objectFit: compact ? 'contain' : 'cover' }}
             fallbackStyle={{ lineHeight: 0 }}
           />
         </div>

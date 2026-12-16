@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
   <defs>
-    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="8" stdDeviation="0" flood-color="#000000" flood-opacity=".18"/>
-    </filter>
+    <linearGradient id="metal" x1="0" y1="0" x2=".38" y2="1">
+      <stop stop-color="#ffe1fd"/><stop offset=".46" stop-color="#c28bff"/><stop offset=".5" stop-color="#6434b9"/><stop offset="1" stop-color="#c28bff"/>
+    </linearGradient>
+    <g id="relief"><path fill="url(#metal)" d="M5 48Q48 -6 91 48Q48 102 5 48Z"/><circle cx="48" cy="48" r="21" fill="#15142a"/><path fill="url(#metal)" d="M48 30 56 48 48 66 40 48Z"/></g>
   </defs>
-  <circle cx="64" cy="64" r="56" fill="#8a5cff" stroke="#17131d" stroke-width="8"/>
-  <circle cx="47" cy="42" r="13" fill="#ffffff" opacity=".35"/>
-  <path d="M51 50c0-22 36-24 36 0 0 18-23 17-23 36" fill="none" stroke="#17131d" stroke-width="12" stroke-linecap="round"/><circle cx="64" cy="98" r="8" fill="#ff5fb7" stroke="#17131d" stroke-width="6"/>
-
+  <use href="#relief" transform="translate(0 2)" stroke="#10101f" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#relief" stroke="#151325" stroke-width="2" stroke-linejoin="round"/>
 </svg>

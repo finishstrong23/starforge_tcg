@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="4" y="4" width="56" height="56" rx="14" fill="#ff6b5b" stroke="#251818" stroke-width="4"/>
-  <path d="M14 48 43 14l7 7-29 34z" fill="#ffe08a" stroke="#251818" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M18 17 48 47" fill="none" stroke="#251818" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="32" cy="32" r="5" fill="#c83333" stroke="#251818" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".38" y2="1">
+      <stop stop-color="#ffded9"/><stop offset=".46" stop-color="#ff6871"/><stop offset=".5" stop-color="#b21f4c"/><stop offset="1" stop-color="#ff6871"/>
+    </linearGradient>
+    <g id="relief"><g transform="rotate(42 48 48)"><path fill="url(#metal)" d="M39 10 48 4 57 10 54 58 71 53 68 65 54 68 54 85 42 85 42 68 28 65 25 53 42 58Z"/><path fill="#16142a" d="M48 14 52 20 48 56Z"/></g></g>
+  </defs>
+  <use href="#relief" transform="translate(0 2)" stroke="#10101f" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#relief" stroke="#151325" stroke-width="2" stroke-linejoin="round"/>
 </svg>
