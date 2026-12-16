@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" rx="48" fill="#ff7043"/><path d="M128 42c38 43 55 79 43 119-13 43-73 43-86 0-11-36 18-62 24-101 16 18 19 37 13 58 29-18 19-48 6-76z" fill="#ffd15c" stroke="#241713" stroke-width="16" stroke-linejoin="round"/><path d="M74 195h108" stroke="#241713" stroke-width="14" stroke-linecap="round"/><circle cx="181" cy="72" r="15" fill="#ffe399"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".38" y2="1">
+      <stop stop-color="#fee883"/><stop offset=".46" stop-color="#ff6a23"/><stop offset=".5" stop-color="#9c192b"/><stop offset="1" stop-color="#ff6a23"/>
+    </linearGradient>
+    <g id="relief"><path fill="url(#metal)" d="M43 88C3 78 14 46 32 33L31 53Q52 35 43 7Q65 15 66 44L77 32C90 60 80 84 56 88Z"/><path fill="#fff4bd" d="M46 84Q26 72 48 52L48 64 59 45Q73 71 46 84"/></g>
+  </defs>
+  <use href="#relief" transform="translate(0 2)" stroke="#10101f" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#relief" stroke="#151325" stroke-width="2" stroke-linejoin="round"/>
+</svg>

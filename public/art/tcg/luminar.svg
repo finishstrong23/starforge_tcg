@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 896" width="640" height="896">
+  <defs>
+    <linearGradient id="rim" x2=".23" y2="1">
+      <stop stop-color="#fff4c8"/><stop offset=".19" stop-color="#ad7746"/>
+      <stop offset=".44" stop-color="#fae2a4"/><stop offset=".68" stop-color="#734325"/>
+      <stop offset=".9" stop-color="#ffc97e"/><stop offset="1" stop-color="#875131"/>
+    </linearGradient>
+    <linearGradient id="enamel" x2=".12" y2="1">
+      <stop stop-color="#fff4af"/><stop offset=".34" stop-color="#d79b46"/>
+      <stop offset=".52" stop-color="#3c2e49"/><stop offset=".92" stop-color="#d79b46"/><stop offset="1" stop-color="#fff4af"/>
+    </linearGradient>
+    <radialGradient id="slate" r=".75"><stop stop-color="#3c2e49"/><stop offset="1" stop-color="#0b0e19"/></radialGradient>
+    <g id="rail" stroke-linejoin="round">
+      <path d="M18 83V814L58 864H163L128 832H72L58 811V720L25 681V648L63 621V123Z" fill="#080c18" stroke="url(#rim)" stroke-width="4"/>
+      <path d="M42 133Q71 202 42 288Q13 202 42 133Z M42 244 57 362 42 470 27 362Z M42 432Q71 526 42 598Q13 526 42 432Z" fill="url(#enamel)" stroke="#fff4af" stroke-width="2"/>
+      <path d="M37 115V608M46 133V588" stroke="url(#rim)" stroke-width="2" opacity=".58"/>
+      <path d="M22 629 62 597 91 619 58 654Z M35 699 52 723V801L35 774Z" fill="url(#enamel)" stroke="url(#rim)" stroke-width="4"/>
+      <path d="M21 111 32 36 129 17 92 41 54 51Z" fill="url(#enamel)" stroke="url(#rim)" stroke-width="4"/>
+    </g>
+  </defs>
+  <path id="border" fill="url(#slate)" fill-rule="evenodd" stroke="url(#rim)" stroke-width="9"
+    d="M47 8H593L632 47V849L593 888H47L8 849V47Z M68 112H572V616H68Z"/>
+  <path d="M43 20H597L620 47V847L592 876H48L20 847V47Z" fill="none" stroke="#d79b46" stroke-width="4"/>
+  <use href="#rail"/><use href="#rail" transform="translate(640) scale(-1 1)"/>
+  <rect id="art-window" x="65" y="109" width="510" height="510" fill="none" stroke="url(#rim)" stroke-width="6"/>
+  <path id="name" d="M83 36H544L580 67 549 98H83Z" fill="url(#slate)" stroke="url(#rim)" stroke-width="4"/>
+  <g id="cost">
+    <path d="M73 13 129 46 119 104 73 132 24 103 15 46Z" fill="url(#enamel)" stroke="url(#rim)" stroke-width="7"/>
+    <path d="M73 28 115 52 107 95 73 115 37 95 29 52Z" fill="#3c2e49" stroke="#fff4af" stroke-width="3"/>
+  </g>
+  <path id="rules" d="M91 643H549L577 672V795L528 837H112L63 795V672Z" fill="url(#slate)" stroke="url(#rim)" stroke-width="4"/>
+  <path d="M95 654H545L565 676V789L521 825H119L75 789V676Z" fill="none" stroke="#d79b46" stroke-width="2"/>
+  <g id="rarity">
+    <path d="M206 620H434L363 637H277Z" fill="url(#rim)"/>
+    <path d="M320 594 359 622 320 655 281 622Z" fill="url(#enamel)" stroke="url(#rim)" stroke-width="5"/>
+    <path id="rarity-inlay" d="M320 605 342 622 320 642 298 622Z" fill="#fff4af"/>
+  </g>
+  <g id="minion-stats" stroke="url(#rim)" stroke-width="7">
+    <path id="attack" d="M71 762 126 799 116 854 71 881 20 852 15 800Z" fill="#56232a"/>
+    <path id="health" d="M514 795 569 764 625 795 616 851 569 882 522 851Z" fill="#16394a"/>
+    <path d="M40 801 71 779 103 801M537 800 569 782 601 800" fill="none" stroke-width="3"/>
+  </g>
+  <path d="M150 858H490L367 867 320 877 273 867Z" fill="url(#enamel)" stroke="url(#rim)" stroke-width="2"/>
+</svg>

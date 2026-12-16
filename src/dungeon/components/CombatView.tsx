@@ -4,8 +4,6 @@ import { useDungeonRun } from '../context/DungeonRunContext';
 import { playCard, attackWithMinion, endPlayerTurn, executeEnemyTurn, getCardChoice, applyAugment } from '../engine/combat';
 import { getCardStats, getCardText } from '../engine/cardStats';
 import { CARD_POOL } from '../data/cards';
-import { pickRandomBackground } from '../assets/backgrounds';
-import { getDungeonSceneArt } from '../assets/basicTokenArt';
 import { EnemyComponent } from './EnemyComponent';
 import { HandComponent } from './HandComponent';
 import { CardComponent } from './CardComponent';
@@ -17,7 +15,7 @@ import { getPotionDef } from '../data/potions';
 import { isChannelCard } from '../engine/combat';
 import { getCardPlayPreview } from '../engine/cardPreview';
 import { FactionResourcePanel } from './FactionResourcePanel';
-import { getCardArt, getRelicArt, getRiftArt, getStatusArt, uiArt } from '../assets/artRegistry';
+import { getCardArt, getCombatArt, getRelicArt, getRiftArt, getStatusArt, uiArt } from '../assets/artRegistry';
 import { TokenArt } from './TokenArt';
 import { getStatusDisplayMeta, getStatusTooltip } from '../utils/statusDisplay';
 
@@ -937,12 +935,7 @@ export const CombatView: React.FC = () => {
     return () => window.clearTimeout(id);
   }, [cs, setCombatState]);
 
-  // Pick a stable random background per encounter, seeded by enemy ID so the
-  // same fight always shows the same scene (and re-renders don't flicker).
-  const bgUrl = useMemo(
-    () => (runState?.phase === 'boss_combat' ? getDungeonSceneArt('boss') : pickRandomBackground(cs?.enemy.id ?? 'default')),
-    [cs?.enemy.id, runState?.phase],
-  );
+  const bgUrl = getCombatArt(runState?.currentAct ?? 1, runState?.phase === 'boss_combat');
   const relics = runState?.relics ?? [];
 
   // Spawn a floating number and auto-remove after animation
